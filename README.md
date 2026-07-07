@@ -84,18 +84,36 @@ git clone https://github.com/yashdocodes/ATM-Simulator-System.git
 
 ## 📷 Screenshots
 
-(Add screenshots here)
+### Login Page
+![Login](images/login.png)
 
-Example:
+### Signup Page
+![Signup](images/signupone.png)
 
-- Login Page
-- Signup Page
-- Main Transaction Screen
-- Deposit Screen
-- Withdraw Screen
-- Balance Enquiry
+### Signup Page 2
+![Signup Page 2](images/signuptwo.png)
 
----
+### Signup Page 3
+![Signup Page 3](images/signupthree.png)
+
+### Transactions
+![Transactions](images/transactions.png)
+
+### Deposit
+![Deposit](images/deposit.png)
+
+### Withdrawal
+![Withdrawal](images/withdrawal.png)
+
+### Balance Enquiry
+![Balance Enquiry](images/balanceenquiry.png)
+
+### Mini Statement
+![Mini Statement](images/ministatement.png)
+
+### PIN Change
+![PIN Change](images/pinchange.png)
+
 
 ## 🎯 Future Improvements
 
