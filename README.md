@@ -128,7 +128,7 @@ git clone https://github.com/yashdocodes/ATM-Simulator-System.git
 
 ## Author
 
-**Yash
+Yash
 
 GitHub:
 https://github.com/yashdocodes
