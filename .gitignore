@@ -1,0 +1,8 @@
+bin/
+*.class
+
+.vscode/
+
+# Optional (if you ever use them)
+out/
+target/
