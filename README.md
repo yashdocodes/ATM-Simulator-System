@@ -1,4 +1,4 @@
-# 🏧 ATM Simulator System
+# ATM Simulator System
 
 A desktop-based ATM Simulator System built using **Java Swing** and **MySQL**. The application simulates the basic functionalities of an ATM, allowing users to perform banking operations through an intuitive graphical interface.
 
