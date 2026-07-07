@@ -4,31 +4,31 @@ A desktop-based ATM Simulator System built using **Java Swing** and **MySQL**. T
 
 ---
 
-## 📌 Features
+## Features
 
-- 🔐 User Login Authentication
-- 📝 New User Registration
-- 💰 Deposit Money
-- 💸 Withdraw Money
-- ⚡ Fast Cash
-- 📊 Balance Enquiry
-- 📃 Mini Statement
-- 🔄 PIN Change
-- 🗃️ MySQL Database Integration
-
----
-
-## 🛠️ Technologies Used
-
-- Java
-- Java Swing
-- JDBC
-- MySQL
-- VS Code
+* User Login Authentication
+* New User Registration
+* Deposit Money
+* Withdraw Money
+* Fast Cash
+* Balance Enquiry
+* Mini Statement
+* PIN Change
+* MySQL Database Integration
 
 ---
 
-## 📂 Project Structure
+## Technologies Used
+
+* Java
+* Java Swing
+* JDBC
+* MySQL
+* VS Code
+
+---
+
+## Project Structure
 
 ATM-Simulator-System
 │
@@ -40,7 +40,7 @@ ATM-Simulator-System
 
 ---
 
-## 🗄️ Database
+## Database
 
 This project uses **MySQL** as its database.
 
@@ -62,7 +62,7 @@ with your own MySQL password.
 
 ---
 
-## 🚀 How to Run
+## How to Run
 
 1. Clone the repository
 
@@ -82,7 +82,7 @@ git clone https://github.com/yashdocodes/ATM-Simulator-System.git
 
 ---
 
-## 📷 Screenshots
+## Screenshots
 
 ### Login Page
 ![Login](images/login.png)
@@ -115,18 +115,18 @@ git clone https://github.com/yashdocodes/ATM-Simulator-System.git
 ![PIN Change](images/pinchange.png)
 
 
-## 🎯 Future Improvements
+## Future Improvements
 
-- Password Encryption
-- Admin Dashboard
-- Transaction History Export
-- Online Banking Support
-- Responsive UI
-- Better Error Handling
+* Password Encryption
+* Admin Dashboard
+* Transaction History Export
+* Online Banking Support
+* Responsive UI
+* Better Error Handling
 
 ---
 
-## 👨‍💻 Author
+## Author
 
 **Yash
 
@@ -136,13 +136,13 @@ https://github.com/yashdocodes
 ---
 
 
-## 📚 Learning Outcomes
+## Learning Outcomes
 
 This project helped me gain hands-on experience with:
 
-- Object-Oriented Programming (OOP) in Java
-- Java Swing GUI development
-- JDBC connectivity
-- MySQL database integration
-- Event-driven programming
-- Git and GitHub version control
+* Object-Oriented Programming (OOP) in Java
+* Java Swing GUI development
+* JDBC connectivity
+* MySQL database integration
+* Event-driven programming
+* Git and GitHub version control
